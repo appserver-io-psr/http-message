@@ -30,7 +30,7 @@ namespace AppserverIo\Psr\HttpMessage;
  * @link      http://www.appserver.io
  * @see      http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
  */
-class ProtocolTest extends \PHPUnit_Framework_TestCase
+class ProtocolTest extends \PHPUnit\Framework\TestCase
 {
 
     /**

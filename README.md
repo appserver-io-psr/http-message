@@ -3,9 +3,7 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/appserver-io-psr/http-message.svg?style=flat-square)](https://packagist.org/packages/appserver-io-psr/http-message) 
  [![Total Downloads](https://img.shields.io/packagist/dt/appserver-io-psr/http-message.svg?style=flat-square)](https://packagist.org/packages/appserver-io-psr/http-message)
  [![License](https://img.shields.io/packagist/l/appserver-io-psr/http-message.svg?style=flat-square)](https://packagist.org/packages/appserver-io-psr/http-message)
- [![Build Status](https://img.shields.io/travis/appserver-io-psr/http-message/master.svg?style=flat-square)](http://travis-ci.org/appserver-io-psr/http-message)
- [![Scrutinizer Code Quality](https://img.shields.io/scrutinizer/g/appserver-io-psr/http-message/master.svg?style=flat-square)](https://scrutinizer-ci.com/g/appserver-io-psr/http-message/?branch=master)
- [![Code Coverage](https://img.shields.io/scrutinizer/coverage/g/appserver-io-psr/http-message/master.svg?style=flat-square)](https://scrutinizer-ci.com/g/appserver-io-psr/http-message/?branch=master)
+ [![Tests](https://github.com/appserver-io-psr/http-message/actions/workflows/tests.yml/badge.svg)](https://github.com/appserver-io-psr/http-message/actions/workflows/tests.yml)
 
 ## Introduction
 
